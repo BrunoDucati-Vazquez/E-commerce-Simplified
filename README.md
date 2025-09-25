@@ -4,18 +4,25 @@ A modern product listing page built with HTML, CSS, and TypeScript. It fetches p
 
 ## Imagens da Aplicação
 
-<img width="1870" height="861" alt="image" src="https://github.com/user-attachments/assets/66ec997d-beef-4b8e-9b9a-8be1fb62f34a" />
+# Imagem da home page
 
 <img width="1882" height="774" alt="image" src="https://github.com/user-attachments/assets/0df61e70-3369-4ead-9d84-643bbfbf740c" />
 
+# Aplicando filtro de produtos mais caros para mais baratos
+
+<img width="1870" height="861" alt="image" src="https://github.com/user-attachments/assets/66ec997d-beef-4b8e-9b9a-8be1fb62f34a" />
+
+# Aplicando filtro de produtos que tenham "Mens"
+
 <img width="1511" height="794" alt="image" src="https://github.com/user-attachments/assets/9844034a-7b21-4ecc-aed6-d229fba86366" />
+
+#  Filtro de produtos que tenham "Mens" e que sejam da categoria men's category
 
 <img width="1208" height="891" alt="image" src="https://github.com/user-attachments/assets/21501111-fba5-4b72-9b75-06d5c014411a" />
 
 ## Features
 
 - **Product Cards:** Displays products in a grid of cards with images, price, description, and category.
-- **Responsive Design:** Adapts layout for desktop, tablet, and mobile screens.
 - **Live Search:** Filters products as you type in the search box.
 - **Sorting:** Sort by most expensive or least expensive products.
 - **Category Filter:** Filter products by category using a dropdown.
