@@ -1,4 +1,4 @@
-# Landpages Projeto04
+# Ecommerce Simplified
 
 A modern product listing page built with HTML, CSS, and TypeScript. It fetches products from the Fake Store API and allows users to search, filter, and sort products interactively.
 
