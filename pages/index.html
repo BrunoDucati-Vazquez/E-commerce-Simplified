@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles/index.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="search-container">
+        <div class="search-input-wrapper">
+            <input id="searchInput" type="text" placeholder="procure um produto!">
+            <img class="search-lupe" src="../images/plus.png" alt="imagem de uma lupa">
+        </div>
+    </div>
+    <div class="filter-controls">
+        <select id="sortSelect">
+            <option value="default">Sort by</option>
+            <option value="expensive">Most Expensive</option>
+            <option value="cheap">Least Expensive</option>
+        </select>
+        <select id="categorySelect">
+            <option value="all">All Categories</option>
+        </select>
+    </div>
+    <div id="products"></div>
+    <div id="pagination" class="pagination-container"></div>
+</body>
+</html>
+
+<script src="../dist/index.js"></script>
